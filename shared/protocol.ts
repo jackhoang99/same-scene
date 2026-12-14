@@ -32,7 +32,7 @@ export type Join = {
   name: string
   platform: Platform
   videoId: string
-  /** Friends who type the same code get a room of their own. Empty for everyone. */
+  /** People who type the same code get a room of their own. Empty for everyone. */
   code: string
   time: number
   playing: boolean

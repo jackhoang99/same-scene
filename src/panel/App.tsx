@@ -50,7 +50,7 @@ function Room({ settings, save }: { settings: Settings; save: (s: Partial<Settin
   return (
     <main className="room">
       <header>
-        <h1>{video ? video.title || 'Loading the title' : 'Watch & Chat'}</h1>
+        <h1>{video ? video.title || 'Loading the title' : 'Same Scene'}</h1>
         <button type="button" className="icon" aria-label="Settings" onClick={() => setOpen(true)}>
           <Gear />
         </button>

@@ -1,6 +1,6 @@
-# Watch & Chat
+# Same Scene
 
-A Chrome extension that puts a chat beside the YouTube or Netflix video you are watching, shared with everyone else who has it open.
+A Chrome extension that opens a chat beside any YouTube or Netflix video, shared with everyone who has the extension and is watching the same thing. No invites or room links: open the video and you are in.
 
 ![Chatting beside a video, with messages about later scenes hidden](docs/chat.png)
 
@@ -10,7 +10,7 @@ A Chrome extension that puts a chat beside the YouTube or Netflix video you are 
 - **No spoilers.** Messages about scenes you haven't reached stay hidden until you get there, so people at different points can share one chat.
 - **See where everyone is.** A strip of the whole video shows each viewer's position and which parts got people talking.
 - **Watch in sync.** Turn it on and play, pause and skip are shared. Ads and buffering on your side don't disturb the others; you catch up afterwards.
-- **Rooms for friends.** Type the same room code to get a chat of your own.
+- **Private rooms, if you want one.** People who type the same room code get a chat of their own.
 
 ![Watching in sync, with the earlier messages now visible](docs/sync.png)
 
@@ -24,7 +24,7 @@ npm run build
 npm run server
 ```
 
-Then open `chrome://extensions`, turn on **Developer mode**, choose **Load unpacked** and pick the `dist` folder. Open a video and click the Watch & Chat icon.
+Then open `chrome://extensions`, turn on **Developer mode**, choose **Load unpacked** and pick the `dist` folder. Open a video and click the Same Scene icon.
 
 Chats are kept in memory until you give the server a database. Copy `.env.example` to `.env` and set `MONGODB_URI` to keep them.
 
@@ -33,8 +33,8 @@ Chats are kept in memory until you give the server a database. Copy `.env.exampl
 The server is a small Node app, so any host that runs a container will do:
 
 ```bash
-docker build -t watch-and-chat .
-docker run -p 3000:3000 -e MONGODB_URI="..." watch-and-chat
+docker build -t same-scene .
+docker run -p 3000:3000 -e MONGODB_URI="..." same-scene
 ```
 
 Build the extension with that address as its default, using `https`:

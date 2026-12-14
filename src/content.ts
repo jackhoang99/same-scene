@@ -3,9 +3,9 @@ import { videoFromUrl } from '../shared/video.ts'
 import type { FromPage, ToPage, VideoState } from './page.ts'
 
 // The panel adds this script again to tabs that were open before the extension was installed.
-const flag = globalThis as typeof globalThis & { watchAndChat?: true }
-if (!flag.watchAndChat) {
-  flag.watchAndChat = true
+const flag = globalThis as typeof globalThis & { sameScene?: true }
+if (!flag.sameScene) {
+  flag.sameScene = true
   start()
 }
 

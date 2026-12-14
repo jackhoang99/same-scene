@@ -31,7 +31,7 @@ export function SettingsForm({ settings, save, done, first }: {
             Room code
             <input name="code" maxLength={limits.code} defaultValue={settings.code} autoComplete="off" aria-describedby="code-help" />
           </label>
-          <p id="code-help">Friends who type the same code get a chat of their own. Leave it empty to chat with everyone.</p>
+          <p id="code-help">People who type the same code get a chat of their own. Leave it empty to chat with everyone.</p>
           <label className="check">
             <input type="checkbox" name="shield" defaultChecked={settings.shield} />
             Hide messages about moments I haven’t reached

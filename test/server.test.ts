@@ -56,7 +56,7 @@ test('messages reach the room and are there for whoever comes later', async () =
   assert.equal(history.viewers.length, 3)
 })
 
-test('a code gives friends a room of their own', async () => {
+test('a code gives people a room of their own', async () => {
   const [a, b] = [connect(), connect()]
   await join(a, 'Mai', 'code', { code: 'Popcorn' })
   await a.emitWithAck('say', { text: 'just us', time: 1 })
